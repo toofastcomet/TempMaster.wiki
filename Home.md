@@ -14,3 +14,6 @@ Hardware image:
 
 Application image:
 ![](http://i.imgur.com/ZZV09yG.jpg)
+
+
+Get V1.0 [Here](https://github.com/toofastcomet/TempMaster/releases) (3 .dll and 1 .exe is all you need to run it).
