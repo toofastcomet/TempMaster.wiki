@@ -1,7 +1,7 @@
 Welcome to the TempMaster wiki!
 
 What is it:
-This is a VS2012 windows form project in C#.  It integrates with a digital temperature probe, specifically called Go!Temp created and sold by Vernier.
+This is a VS2012 windows form project in C#.  It integrates with a digital temperature probe, specifically called Go!Temp created and sold by [Vernier](http://www.vernier.com/products/sensors/temperature-sensors/go-temp/).
 
 Why:
 It's purpose is to ease and automate measuring temperatures digitally.  I had home beer brewing in mind.
