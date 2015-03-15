@@ -16,4 +16,4 @@ Application image:
 ![](http://i.imgur.com/ZZV09yG.jpg)
 
 
-Get V1.01 [Here](https://github.com/toofastcomet/TempMaster/releases) (The 3 .dll and 1 .exe is all you need to run it).
+Get V1.02 [Here](https://github.com/toofastcomet/TempMaster/releases) (The 3 .dll and 1 .exe is all you need to run it).
